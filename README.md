@@ -1,4 +1,4 @@
-Copyright (c) 2026, mnheia
+Copyright (c) 2026 Mnheia
 
 # mikrotik-tools
 Small Linux/Bash utilities for MikroTik RouterOS administration.

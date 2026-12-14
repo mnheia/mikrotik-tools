@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # IPv4 threat feed synchronization for MikroTik RouterOS.
-# Copyright (c) 2026, mnheia
+# Copyright (c) 2026 Mnheia
 # Fail-closed synchronization; unrelated address-list entries are never changed.
 set -Eeuo pipefail
 
